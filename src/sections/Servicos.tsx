@@ -63,19 +63,6 @@ const services: {
       </svg>
     ),
   },
-  {
-    title: 'Criação e Integração de API',
-    servico: 'api',
-    subtitle: 'Conecte sistemas e automatize processos',
-    features: ['APIs REST personalizadas', 'Integração com plataformas', 'Documentação técnica', 'Automação de fluxos'],
-    icon: (
-      <svg {...iconProps}>
-        <path d="M8 9l-3 3 3 3" />
-        <path d="M16 9l3 3-3 3" />
-        <path d="M14 4l-4 16" />
-      </svg>
-    ),
-  },
 ];
 
 function ServiceIcon({ children }: { children: ReactNode }) {
@@ -124,7 +111,7 @@ export function Servicos() {
           Soluções completas para marcas que querem crescer.
         </h2>
 
-        <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {services.map((service, i) => (
             <div
               key={service.title}

@@ -5,7 +5,6 @@ const SERVICO_LABELS: Record<string, string> = {
   artes: 'Artes para redes sociais',
   video: 'Vídeos profissionais',
   site: 'Sites e landing pages',
-  api: 'Criação e integração de API',
   redes: 'Gerenciar rede social',
   identidade: 'Criar identidade visual',
   outro: 'Outro',

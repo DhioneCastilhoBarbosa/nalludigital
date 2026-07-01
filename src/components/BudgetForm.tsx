@@ -94,7 +94,6 @@ export function BudgetForm({ id }: BudgetFormProps) {
         <option value="artes">Artes para redes sociais</option>
         <option value="video">Vídeos profissionais</option>
         <option value="site">Sites e landing pages</option>
-        <option value="api">Criação e integração de API</option>
         <option value="redes">Gerenciar rede social</option>
         <option value="identidade">Criar identidade visual</option>
         <option value="outro">Outro</option>
